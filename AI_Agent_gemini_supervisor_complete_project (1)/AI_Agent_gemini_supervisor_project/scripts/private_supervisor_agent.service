@@ -1,0 +1,16 @@
+[Unit]
+Description=Private Supervisor Incident Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/private_supervisor_agent
+EnvironmentFile=/opt/private_supervisor_agent/.env
+ExecStart=/opt/private_supervisor_agent/.venv/bin/python /opt/private_supervisor_agent/main.py
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target

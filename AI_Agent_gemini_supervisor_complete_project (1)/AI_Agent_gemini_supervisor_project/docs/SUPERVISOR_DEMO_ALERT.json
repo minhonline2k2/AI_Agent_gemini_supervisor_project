@@ -1,0 +1,14 @@
+{
+  "alertname": "SUPERVISOR Service DOWN",
+  "status": "FIRING",
+  "instance": "demo-supervisor-server",
+  "startsAt": "2026-04-09T09:00:00Z",
+  "labels": {
+    "process": "demo_supervisor_service",
+    "severity": "critical"
+  },
+  "metric_name": "supervisor_service_status",
+  "metric_value": 0,
+  "stderr_logfile": "/var/log/supervisor/demo_supervisor_service/demo_supervisor_service.err.log",
+  "stdout_logfile": "/var/log/supervisor/demo_supervisor_service/demo_supervisor_service.out.log"
+}

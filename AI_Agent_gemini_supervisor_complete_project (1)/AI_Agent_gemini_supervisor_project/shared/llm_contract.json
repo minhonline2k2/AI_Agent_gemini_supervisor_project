@@ -1,0 +1,30 @@
+{
+  "agent": "supervisor_incident_agent",
+  "severity": "critical|high|medium|low",
+  "instance": "<server>",
+  "service": "<service>",
+  "detected_state": "<RUNNING|STOPPED|EXITED|FATAL|BACKOFF|STARTING|UNKNOWN>",
+  "root_cause_category": "<APP_CRASH|CONFIG_ERROR|DEPENDENCY_DOWN|PORT_CONFLICT|PERMISSION_ERROR|FILE_NOT_FOUND|RESOURCE_EXHAUSTED|PROCESS_FLAPPING|MANUAL_STOP_OR_DEPLOY|UNKNOWN>",
+  "root_cause_summary": "<summary>",
+  "evidence": [
+    "<e1>",
+    "<e2>",
+    "<e3>"
+  ],
+  "impact": "<impact>",
+  "recommended_actions": [
+    "<a1>",
+    "<a2>",
+    "<a3>"
+  ],
+  "safe_commands_to_run": [
+    "<c1>",
+    "<c2>",
+    "<c3>"
+  ],
+  "commands_requiring_approval": [
+    "<c1>",
+    "<c2>"
+  ],
+  "confidence": 0.0
+}
